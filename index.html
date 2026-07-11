@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atul Solanki — Reservoir Engineer</title>
+<meta name="description" content="Atul Solanki — Reservoir Engineer resume tailored for bp Global Subsurface Solutions, Pune">
+<style>
+  :root{
+    --ink:#152A20;
+    --body:#33443B;
+    --muted:#5C6D63;
+    --green:#0B6E42;
+    --green-dark:#063C26;
+    --green-tint:#EDF5F0;
+    --gold:#C99A2E;
+    --line:#DCE6DF;
+    --white:#FFFFFF;
+    --max-w:840px;
+  }
+
+  *{ box-sizing:border-box; }
+
+  html,body{
+    margin:0;
+    padding:0;
+    background:#F4F6F5;
+    color:var(--body);
+    font-family:"Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size:13px;
+    line-height:1.42;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  .page{
+    max-width:var(--max-w);
+    margin:32px auto;
+    background:var(--white);
+    box-shadow:0 8px 30px rgba(11,110,66,0.08), 0 1px 3px rgba(0,0,0,0.04);
+    position:relative;
+  }
+
+  .horizon{
+    height:6px;
+    width:100%;
+    background:linear-gradient(90deg, var(--green-dark) 0%, var(--green) 55%, var(--gold) 100%);
+  }
+
+  header.masthead{
+    padding:24px 44px 16px 44px;
+    border-bottom:1px solid var(--line);
+  }
+
+  .name{
+    font-family:Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    font-size:29px;
+    font-weight:600;
+    color:var(--ink);
+    letter-spacing:0.2px;
+    margin:0;
+  }
+
+  .role-line{
+    margin:5px 0 12px 0;
+    font-size:12.8px;
+    font-weight:600;
+    color:var(--green);
+    letter-spacing:0.3px;
+  }
+
+  .contact-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:3px 16px;
+    font-size:11.5px;
+    color:var(--muted);
+  }
+
+  .contact-row span{ white-space:nowrap; }
+  .contact-row .sep{ color:var(--line); }
+  .contact-row a{
+    color:var(--muted);
+    text-decoration:none;
+    border-bottom:1px solid var(--line);
+  }
+  .contact-row a:hover{
+    color:var(--green-dark);
+    border-bottom-color:var(--green);
+  }
+
+  main{ padding:4px 44px 28px 44px; }
+
+  section{ margin-top:18px; }
+  section:first-of-type{ margin-top:16px; }
+
+  h2.section-title{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-family:Georgia, "Iowan Old Style", serif;
+    font-size:12px;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:1.4px;
+    color:var(--green-dark);
+    margin:0 0 10px 0;
+    padding-bottom:6px;
+    border-bottom:1.5px solid var(--green);
+  }
+
+  h2.section-title .mark{
+    color:var(--gold);
+    font-size:14px;
+    line-height:1;
+  }
+
+  .summary-text{
+    font-size:12.6px;
+    color:var(--body);
+    margin:0;
+  }
+
+  /* Core competencies grid */
+  .competency-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:7px 10px;
+  }
+  .competency-item{
+    background:var(--green-tint);
+    border-left:3px solid var(--green);
+    padding:6px 9px;
+    font-size:11.3px;
+    font-weight:600;
+    color:var(--ink);
+    line-height:1.3;
+  }
+
+  /* Technical skills */
+  .skills-columns{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:4px 30px;
+  }
+  .skills-columns h3{
+    font-size:10.3px;
+    text-transform:uppercase;
+    letter-spacing:0.8px;
+    color:var(--green);
+    margin:8px 0 5px 0;
+  }
+  .skills-columns h3:first-child{ margin-top:0; }
+  .tag-list{
+    display:flex;
+    flex-wrap:wrap;
+    gap:5px;
+    margin:0 0 3px 0;
+  }
+  .tag{
+    font-size:10.6px;
+    color:var(--green-dark);
+    background:#FFFFFF;
+    border:1px solid var(--line);
+    padding:2px 8px;
+    border-radius:2px;
+  }
+
+  /* Experience */
+  .job{
+    margin-bottom:13px;
+    padding-left:14px;
+    border-left:2px solid var(--line);
+    position:relative;
+  }
+  .job::before{
+    content:"";
+    position:absolute;
+    left:-5px;
+    top:4px;
+    width:7px;
+    height:7px;
+    background:var(--green);
+    border-radius:50%;
+  }
+  .job:last-child{ margin-bottom:0; }
+
+  .job-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    flex-wrap:wrap;
+    gap:3px 14px;
+  }
+
+  .job-title{
+    font-size:13px;
+    font-weight:700;
+    color:var(--ink);
+  }
+  .job-org{
+    font-weight:600;
+    color:var(--green-dark);
+  }
+  .job-dates{
+    font-size:11px;
+    color:var(--muted);
+    font-weight:600;
+    white-space:nowrap;
+  }
+  .job-location{
+    font-size:11px;
+    color:var(--muted);
+    font-style:italic;
+    margin:1px 0 5px 0;
+  }
+
+  ul.bullets{
+    margin:0;
+    padding-left:16px;
+  }
+  ul.bullets li{
+    margin-bottom:3px;
+    font-size:11.8px;
+    color:var(--body);
+  }
+  ul.bullets li:last-child{ margin-bottom:0; }
+  ul.bullets li::marker{ color:var(--green); }
+
+  /* Achievements */
+  .achieve-list{
+    list-style:none;
+    margin:0;
+    padding:0;
+  }
+  .achieve-list li{
+    display:flex;
+    gap:9px;
+    font-size:11.8px;
+    color:var(--body);
+    padding:6px 0;
+    border-bottom:1px dashed var(--line);
+  }
+  .achieve-list li:last-child{ border-bottom:none; }
+  .achieve-list .icon{
+    color:var(--gold);
+    font-size:12px;
+    line-height:1.4;
+  }
+
+  /* Education & certifications two-up */
+  .two-col{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:24px;
+  }
+  .edu-item{ margin-bottom:10px; }
+  .edu-item:last-child{ margin-bottom:0; }
+  .edu-degree{ font-weight:700; color:var(--ink); font-size:12px; }
+  .edu-school{ color:var(--green-dark); font-size:11.3px; font-weight:600; }
+  .edu-year{ color:var(--muted); font-size:10.6px; }
+
+  .cert-list{
+    list-style:none;
+    margin:0;
+    padding:0;
+  }
+  .cert-list li{
+    font-size:11.5px;
+    color:var(--body);
+    padding:4.5px 0 4.5px 18px;
+    position:relative;
+    border-bottom:1px dashed var(--line);
+  }
+  .cert-list li:last-child{ border-bottom:none; }
+  .cert-list li::before{
+    content:"✓";
+    position:absolute;
+    left:0;
+    color:var(--green);
+    font-weight:700;
+    font-size:12px;
+  }
+
+  footer.meta{
+    padding:10px 44px 18px 44px;
+    font-size:9.5px;
+    color:var(--muted);
+    text-align:center;
+  }
+
+  @media (max-width:640px){
+    .page{ margin:0; box-shadow:none; }
+    header.masthead, main{ padding-left:22px; padding-right:22px; }
+    .competency-grid{ grid-template-columns:1fr 1fr; }
+    .skills-columns, .two-col{ grid-template-columns:1fr; }
+    .name{ font-size:27px; }
+  }
+
+  @media print{
+    html,body{ background:#FFFFFF; }
+    .page{ box-shadow:none; margin:0; max-width:100%; }
+    @page{ size:A4; margin:10mm 14mm; }
+    .job{ break-inside:avoid; page-break-inside:avoid; }
+    .edu-item{ break-inside:avoid; page-break-inside:avoid; }
+    a{ color:inherit; text-decoration:none; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="horizon" aria-hidden="true"></div>
+
+  <header class="masthead">
+    <h1 class="name">Atul Solanki</h1>
+    <div class="role-line">Reservoir Engineer &nbsp;|&nbsp; Classical &amp; Dynamic Reservoir Simulation &nbsp;|&nbsp; CCUS &amp; Waterflood Workflows</div>
+    <div class="contact-row">
+      <span>Ahmedabad, Gujarat, India</span>
+      <span class="sep">•</span>
+      <span><a href="tel:+919479400587">+91 9479400587</a></span>
+      <span class="sep">•</span>
+      <span><a href="mailto:atulkgn1000@gmail.com?subject=Great%20News%20%E2%80%94%20We%27ve%20Reviewed%20Your%20Resume&amp;body=Hi%20Atul%2C%0D%0A%0D%0AThank%20you%20for%20sharing%20your%20resume.%20We%27ve%20reviewed%20your%20background%20and%20are%20impressed%20with%20your%20experience%20in%20reservoir%20engineering%20and%20simulation.%20We%27d%20like%20to%20move%20forward%20with%20your%20application%20and%20discuss%20next%20steps.%0D%0A%0D%0ACould%20you%20let%20us%20know%20your%20availability%20for%20a%20quick%20call%20this%20week%3F%0D%0A%0D%0ALooking%20forward%20to%20connecting.%0D%0A%0D%0ABest%20regards%2C">atulkgn1000@gmail.com</a></span>
+      <span class="sep">•</span>
+      <span><a href="https://github.com/AtulSolanki07/Resume/index.html" target="_blank" rel="noopener">Digital Profile</a></span>
+      <span class="sep">•</span>
+      <span><a href="https://www.linkedin.com/in/atulsolankinv" target="_blank" rel="noopener">Check out Atul Solanki&rsquo;s profile on LinkedIn</a></span>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="summary">
+      <h2 class="section-title"><span class="mark">◆</span>Professional Summary</h2>
+      <p class="summary-text">
+        Reservoir Engineer with 5+ years of experience spanning classical reservoir engineering analysis, dynamic
+        reservoir simulation, and reservoir surveillance across operator and software-vendor environments. Skilled in
+        black oil, compositional, thermal, and CO2 storage/CCUS modelling using CMG simulation tools, with hands-on
+        exposure to Halliburton Nexus. Background includes waterflood reservoir management (WRFM), decline curve and
+        production forecasting, resource progression, and QA/QC of simulation workflows, gained across Shell, CMG,
+        and Cairn Oil &amp; Gas. Comfortable working in globally distributed, cross-functional squad teams and
+        translating simulation outputs into field development decisions.
+      </p>
+    </section>
+
+    <section id="competencies">
+      <h2 class="section-title"><span class="mark">◆</span>Core Competencies</h2>
+      <div class="competency-grid">
+        <div class="competency-item">Classical Reservoir Engineering Analysis</div>
+        <div class="competency-item">Decline Curve &amp; Material Balance</div>
+        <div class="competency-item">Dynamic Reservoir Simulation</div>
+        <div class="competency-item">CO2 Storage &amp; CCUS Modelling</div>
+        <div class="competency-item">Waterflood &amp; WRFM Workflows</div>
+        <div class="competency-item">Compositional &amp; Thermal Simulation</div>
+        <div class="competency-item">Production Forecasting</div>
+        <div class="competency-item">Resource &amp; Reserves Progression</div>
+        <div class="competency-item">Simulation QA/QC &amp; Validation</div>
+        <div class="competency-item">Field Development Planning Support</div>
+        <div class="competency-item">Cross-Functional Squad Collaboration</div>
+        <div class="competency-item">Customer-Facing Technical Support</div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title"><span class="mark">◆</span>Technical Skills &amp; Tools</h2>
+      <div class="skills-columns">
+        <div>
+          <h3>Simulation Software</h3>
+          <div class="tag-list">
+            <span class="tag">CMG IMEX</span>
+            <span class="tag">CMG GEM</span>
+            <span class="tag">CMG STARS</span>
+            <span class="tag">CMG-CoFlow</span>
+            <span class="tag">Halliburton Nexus</span>
+          </div>
+          <h3>Reservoir Engineering</h3>
+          <div class="tag-list">
+            <span class="tag">Reservoir Simulation</span>
+            <span class="tag">Reservoir Forecasting</span>
+            <span class="tag">WRFM Workflows</span>
+            <span class="tag">CO2 Storage Modelling</span>
+          </div>
+        </div>
+        <div>
+          <h3>Analysis &amp; Reporting</h3>
+          <div class="tag-list">
+            <span class="tag">Python</span>
+            <span class="tag">MS Excel</span>
+            <span class="tag">Uncertainty Workflows</span>
+            <span class="tag">Technical Documentation</span>
+          </div>
+          <h3>Ways of Working</h3>
+          <div class="tag-list">
+            <span class="tag">Agile Delivery</span>
+            <span class="tag">Squad-Based Teams</span>
+            <span class="tag">Cross-Functional Reviews</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2 class="section-title"><span class="mark">◆</span>Professional Experience</h2>
+
+      <div class="job">
+        <div class="job-head">
+          <div><span class="job-title">Reservoir Simulation Engineer</span> — <span class="job-org">Computer Modelling Group (CMG)</span></div>
+          <div class="job-dates">January 2026 – Present</div>
+        </div>
+        <div class="job-location">Ahmedabad, Gujarat, India</div>
+        <ul class="bullets">
+          <li>Completed advanced CMG simulation training at CMG global headquarters in Calgary, Canada, building deep technical expertise in compositional, thermal, and CO2 storage/CCUS modelling workflows.</li>
+          <li>Provide reservoir simulation support and application troubleshooting for IRS ONGC Ahmedabad users, guiding model setup, simulation analysis, and adoption of simulation best practices.</li>
+          <li>Partner directly with customers to resolve simulation and workflow issues, strengthening judgement across classical reservoir engineering analysis and dynamic simulation.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <div><span class="job-title">Engineer, Process Data — Subsurface and Wells</span> — <span class="job-org">Shell</span></div>
+          <div class="job-dates">January 2025 – January 2026</div>
+        </div>
+        <div class="job-location">Chennai, Tamil Nadu, India</div>
+        <ul class="bullets">
+          <li>Validated ensemble-based reservoir modelling workflows in collaboration with service providers, supporting resource assessment and uncertainty analysis.</li>
+          <li>Applied CMG IMEX and Halliburton Nexus simulators to classical reservoir engineering analyses supporting four Shell subsurface assets.</li>
+          <li>Supported ARR/AWR planning and optimization, translating simulation outputs into production forecasts and field development decisions.</li>
+          <li>Applied WRFM and Production Technology workflows, contributing directly to waterflood reservoir management and field optimization activities.</li>
+          <li>Led cross-functional WRFM reviews and workflow exercises, aligning reservoir engineering insight with squad-based delivery teams.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <div><span class="job-title">Engineer, Process Data — Subsurface and Wells</span> — <span class="job-org">Shell</span></div>
+          <div class="job-dates">December 2022 – December 2024</div>
+        </div>
+        <div class="job-location">Chennai, Tamil Nadu, India</div>
+        <ul class="bullets">
+          <li>Contributed to development and QA/QC of Shell's in-house reservoir modelling suite, validating simulation workflows using CMG-CoFlow.</li>
+          <li>Authored technical documentation supporting end-user adoption of reservoir simulation tools across the organization.</li>
+          <li>Operated within Agile-based development sprints, delivering iterative improvements to reservoir engineering software workflows.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <div><span class="job-title">Reservoir Engineer</span> — <span class="job-org">Cairn Oil and Gas</span></div>
+          <div class="job-dates">April 2021 – November 2022</div>
+        </div>
+        <div class="job-location">Gurugram, Haryana, India</div>
+        <ul class="bullets">
+          <li>Built and maintained reservoir simulation models using CMG-IMEX, generating production forecasts for field development planning scenarios.</li>
+          <li>Translated dynamic simulation outputs into actionable insights supporting reserves estimation and resource progression decisions.</li>
+          <li>Delivered classical reservoir engineering analysis to inform hydrocarbon resource evaluation and development planning.</li>
+        </ul>
+      </div>
+
+    </section>
+
+    <section id="achievements">
+      <h2 class="section-title"><span class="mark">◆</span>Key Achievements</h2>
+      <ul class="achieve-list">
+        <li><span class="icon">◆</span>Selected for advanced CMG simulation training at CMG's global headquarters in Calgary, Canada, gaining specialized expertise in CO2 storage and CCUS modelling.</li>
+        <li><span class="icon">◆</span>Built cross-industry reservoir simulation experience spanning an operator (Cairn), a supermajor (Shell), and a leading simulation software vendor (CMG) — a rare, complete view of the reservoir engineering workflow.</li>
+        <li><span class="icon">◆</span>Contributed to WRFM practitioner-level waterflood management workflows and cross-functional reviews supporting four Shell subsurface assets.</li>
+        <li><span class="icon">◆</span>Supported QA/QC and validation of an in-house reservoir modelling suite, strengthening simulation reliability for end users.</li>
+      </ul>
+    </section>
+
+    <section id="education-certs">
+      <h2 class="section-title"><span class="mark">◆</span>Education &amp; Certifications</h2>
+      <div class="two-col">
+        <div>
+          <div class="edu-item">
+            <div class="edu-degree">B.Tech, Petroleum Engineering</div>
+            <div class="edu-school">Indian Institute of Technology (ISM), Dhanbad</div>
+            <div class="edu-year">2020</div>
+          </div>
+          <div class="edu-item">
+            <div class="edu-degree">Post Graduate Program, Data Science &amp; Business Analytics</div>
+            <div class="edu-school">Texas McCombs School of Business</div>
+            <div class="edu-year">2022</div>
+          </div>
+        </div>
+        <div>
+          <ul class="cert-list">
+            <li>CMG Modelling Workflows</li>
+            <li>WRFM Practitioner — Shell</li>
+            <li>Production Technology (PT100)</li>
+            <li>AI For Everyone</li>
+            <li>Excel Skills for Business</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="meta">Atul Solanki — Reservoir Engineer — References available on request</footer>
+</div>
+</body>
+</html>
